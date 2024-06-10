@@ -1,0 +1,1 @@
+https://github.com/ketederesa/ketederesa/settings/tag_protection
